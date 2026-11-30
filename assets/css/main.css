@@ -188,6 +188,8 @@ main { padding-block: var(--s7) var(--s8); }
 .tl-thumb:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgb(0 0 0 / .1); }
 .tl-thumb img { display: block; width: 100%; height: auto; }
 .programme { list-style: none; margin: var(--s2) 0 0; padding: 0; display: grid; gap: var(--s2); border-left: 2px solid var(--rule); padding-left: var(--s4); max-width: 38rem; }
+.tl-body .programme-label { font-family: var(--f-ui); font-size: var(--t-xs); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-top: var(--s2); }
+.programme-label + .programme { margin-top: 0; }
 .programme li { display: grid; gap: 1px; font-size: var(--t-sm); line-height: 1.45; }
 .programme .who { font-family: var(--f-ui); font-weight: 600; font-size: var(--t-xs); letter-spacing: .04em; color: var(--accent); }
 .tl-links { font-family: var(--f-ui); font-size: var(--t-sm); margin-top: var(--s1); }

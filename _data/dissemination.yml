@@ -12,6 +12,7 @@
 #   when:       optional, room and time, e.g. "Room 6, 10:30–13:30"
 #   text:       optional short description
 #   programme:  optional list of talks, each with "speaker" and "title"
+#   programme_label: optional heading above the programme, e.g. "Papers by the WorKnow team"
 #   flyer:      optional PDF uploaded to assets/docs/
 #   thumb:      optional picture of the flyer uploaded to assets/img/flyers/ (about 300 px wide)
 #   link:       optional link to an external page (conference website, slides…)
@@ -59,3 +60,71 @@
   speakers: Raffaele Danna and Jip van Besouw
   title: "Money problems: Struggling with value, coins, and precision in late medieval and early modern Europe"
   place: "How much? Global histories and material cultures of accountancy and meteorology, ICMS, Edinburgh"
+
+- date: 2026-11-26
+  end_date: 2026-11-27
+  type: Conference paper
+  speakers: Andrea Papi
+  title: "Geometry in Use: A Late Medieval Case Study of the Practices and Transmission of Vernacular Geometry"
+  place: Annual Colloquium of the Revue d’Histoire des Mathématiques, Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen
+  when: talk on 27 November, 14:00
+  flyer: /assets/docs/2026-11-26-erlangen-revue-histoire-mathematiques.pdf
+  thumb: /assets/img/flyers/2026-11-26-erlangen-revue-histoire-mathematiques.jpg
+
+- date: 2026-10-22
+  end_date: 2026-10-25
+  type: Conference paper
+  speakers: Raffaele Danna and Andrea Papi
+  title: "State capacity in miniature: A late medieval case of state-building and engineering expertise"
+  place: SHOT (Society for the History of Technology) Annual Meeting, online
+
+- date: 2026-09-25
+  type: Public lecture
+  speakers: Andrea Papi
+  title: "Sulle tracce di Mariotto Guiducci. Un francescano a Montevarchi nel ’400: tra matematica, mercatura e convento"
+  place: Accademia Valdarnese del Poggio, Montevarchi (Arezzo)
+  when: Sala Grande dell’Accademia, 17:30
+  flyer: /assets/docs/2026-09-25-montevarchi-accademia-del-poggio.pdf
+  thumb: /assets/img/flyers/2026-09-25-montevarchi-accademia-del-poggio.jpg
+
+- date: 2026-06-04
+  end_date: 2026-06-05
+  type: Conference paper
+  speakers: Raffaele Danna, Stefano Locatelli and Andrea Papi
+  title: "Of Numbers and Practices: The Emergence of a Culture of Commerce and Accounting in Late Medieval Italy"
+  place: Accounting History Review International Conference, Meiji Gakuin University, Tokyo
+
+- date: 2026-04-10
+  end_date: 2026-04-12
+  type: Conference paper
+  speakers: Raffaele Danna
+  title: "Reading Numeracy through Accounting Sources: The Use of Numerals in European Accounts, 14th–17th Centuries"
+  place: Economic History Society Annual Conference, London School of Economics, London
+
+- date: 2026-02-05
+  end_date: 2026-02-06
+  type: Workshop
+  organised: true
+  title: "Knowledge in Use: Practices and Practitioners in the Renaissance and Early Modern Period"
+  place: Scuola Superiore Sant’Anna, Pisa
+  when: Main Campus, Room 3
+  text: Two days of papers, each with a discussant, on how knowledge was made, written down and passed on by practitioners, from architects and engineers to merchants, miners and mathematicians, with speakers from across Europe and beyond.
+  programme_label: Papers by the WorKnow team
+  programme:
+    - speaker: Jip van Besouw
+      title: "Projecting to paint: the long road towards focusing the camera obscura, 1568–1711"
+    - speaker: Raffaele Danna
+      title: "Knowledge in Use. Manuals as Objects and Sources of Knowledge in Late Medieval and Early Modern Europe"
+    - speaker: Andrea Papi
+      title: "Crafting a Mathematics Manual: The Genesis of an Abacus Book"
+  flyer: /assets/docs/2026-02-05-workshop-knowledge-in-use.pdf
+  thumb: /assets/img/flyers/2026-02-05-workshop-knowledge-in-use.jpg
+
+- date: 2025-11-14
+  end_date: 2025-11-16
+  type: Conference paper
+  speakers: Andrea Papi
+  title: "«Ora ti voglio insegnare alquante ragioni…». Cultura e apprendimento della matematica pratica nell’Italia tardo medievale"
+  place: "Livelli e forme della cultura negli ultimi secoli del Medioevo, XXX Convegno Internazionale di Studi, Pistoia"
+  flyer: /assets/docs/2025-11-14-pistoia-cissa-convegno.pdf
+  thumb: /assets/img/flyers/2025-11-14-pistoia-cissa-convegno.jpg

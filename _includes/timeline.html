@@ -26,6 +26,7 @@
       <p class="meta">{{ e.place }}{% if e.when %} · {{ e.when }}{% endif %}</p>
       {%- if e.text %}<p>{{ e.text }}</p>{% endif %}
       {%- if e.programme %}
+      {%- if e.programme_label %}<p class="programme-label">{{ e.programme_label }}</p>{% endif %}
       <ol class="programme">
         {%- for t in e.programme %}
         <li><span class="who">{{ t.speaker }}</span> <span class="what">{{ t.title }}</span></li>

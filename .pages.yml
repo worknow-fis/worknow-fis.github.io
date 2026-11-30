@@ -49,6 +49,9 @@ content:
       - name: text
         label: Short description
         type: text
+      - name: programme_label
+        label: Heading above the programme (optional)
+        type: string
       - name: programme
         label: Programme (talks)
         type: object
