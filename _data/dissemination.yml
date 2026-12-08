@@ -135,20 +135,15 @@
   type: Conference session
   organised: true
   title: "Knowledge in Use: Actors, Sources, and Methodologies for the Study of Practical Knowledge"
-  speakers: Session organised by Raffaele Danna and Giuliana Freschi · Chair Giovanni Federico (NYU Abu Dhabi)
+  speakers: Session organised by Raffaele Danna and Giuliana Freschi
   place: Second ARiSE Conference (Associazione Italiana per la Ricerca in Storia Economica), Università degli Studi di Napoli Parthenope, Naples
-  when: Session 8, Friday 11 December, 11:00–12:15, Room 1.1
   text: Bringing together economic history, the history of science and women’s economic thought, the session presents case studies of how practical knowledge emerged, was codified, institutionalised and transmitted, as a key engine of economic change.
-  programme_label: Papers
+  programme_label: Presentations
   programme:
     - speaker: Raffaele Danna
       title: "The Craft of Indo-Arabic Numerals: How Practical Arithmetic Shaped Commerce and Mathematics in Western Europe, 1200–1600 (Harvard University Press, 2026)"
     - speaker: Giuliana Freschi
       title: "Women in the Making of Practical Knowledge: Midwifery Manuals in Europe, 1600–1800"
-    - speaker: Gabriele Cappelli, Suvi Heikkuri and Andrea Incerpi
-      title: "Social Capital and the Rise of Technical Education in Liberal Italy, 1871–1911"
-    - speaker: Stefania Licini and Manuela Mosca
-      title: "Women’s Economic Thought in Practice: The Transition from Charity to Philanthropy"
   flyer: /assets/docs/2026-12-11-arise-second-conference-programme.pdf
   flyer_label: Conference programme (PDF)
   thumb: /assets/img/flyers/2026-12-11-arise-second-conference-programme.jpg
