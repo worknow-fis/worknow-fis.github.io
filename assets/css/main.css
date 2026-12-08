@@ -155,10 +155,12 @@ main { padding-block: var(--s7) var(--s8); }
 .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s6); }
 .field { display: grid; gap: var(--s3); align-content: start; min-width: 0; }
 .aims { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5); }
-.aims li { display: grid; gap: var(--s2); align-content: start; padding-top: var(--s3); border-top: 2px solid var(--accent); min-width: 0; }
+.aims { grid-template-rows: auto auto; row-gap: 0; }
+.aims li { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: var(--s2); align-content: start; padding-top: var(--s3); border-top: 2px solid var(--accent); min-width: 0; }
 .aims strong { font-weight: 600; }
 .split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s7); }
-@media (max-width: 760px) { .fields, .aims, .split { grid-template-columns: 1fr; } }
+.split > .block { align-content: start; }
+@media (max-width: 760px) { .fields, .aims, .split { grid-template-columns: 1fr; } .aims { grid-template-rows: none; row-gap: var(--s5); } .aims li { grid-row: auto; grid-template-rows: none; } }
 
 /* ---------- Lists of dated items (Home, Dissemination) ---------- */
 .events, .pubs { list-style: none; margin: 0; padding: 0; display: grid; }
