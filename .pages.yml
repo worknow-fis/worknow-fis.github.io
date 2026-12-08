@@ -66,6 +66,9 @@ content:
       - name: flyer
         label: Flyer (PDF)
         type: file
+      - name: flyer_label
+        label: Text of the flyer link (optional)
+        type: string
       - name: thumb
         label: Picture of the flyer (about 300 px wide)
         type: image

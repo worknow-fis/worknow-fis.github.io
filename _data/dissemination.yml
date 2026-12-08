@@ -13,7 +13,8 @@
 #   text:       optional short description
 #   programme:  optional list of talks, each with "speaker" and "title"
 #   programme_label: optional heading above the programme, e.g. "Papers by the WorKnow team"
-#   flyer:      optional PDF uploaded to assets/docs/
+#   flyer:      optional PDF (or image) uploaded to assets/docs/
+#   flyer_label: optional text for the flyer link (default "Flyer and programme (PDF)")
 #   thumb:      optional picture of the flyer uploaded to assets/img/flyers/ (about 300 px wide)
 #   link:       optional link to an external page (conference website, slides…)
 
@@ -128,3 +129,45 @@
   place: "Livelli e forme della cultura negli ultimi secoli del Medioevo, XXX Convegno Internazionale di Studi, Pistoia"
   flyer: /assets/docs/2025-11-14-pistoia-cissa-convegno.pdf
   thumb: /assets/img/flyers/2025-11-14-pistoia-cissa-convegno.jpg
+
+- date: 2026-12-11
+  end_date: 2026-12-12
+  type: Conference session
+  organised: true
+  title: "Knowledge in Use: Actors, Sources, and Methodologies for the Study of Practical Knowledge"
+  speakers: Session organised by Raffaele Danna and Giuliana Freschi · Chair Giovanni Federico (NYU Abu Dhabi)
+  place: Second ARiSE Conference (Associazione Italiana per la Ricerca in Storia Economica), Università degli Studi di Napoli Parthenope, Naples
+  when: Session 8, Friday 11 December, 11:00–12:15, Room 1.1
+  text: Bringing together economic history, the history of science and women’s economic thought, the session presents case studies of how practical knowledge emerged, was codified, institutionalised and transmitted, as a key engine of economic change.
+  programme_label: Papers
+  programme:
+    - speaker: Raffaele Danna
+      title: "The Craft of Indo-Arabic Numerals: How Practical Arithmetic Shaped Commerce and Mathematics in Western Europe, 1200–1600 (Harvard University Press, 2026)"
+    - speaker: Giuliana Freschi
+      title: "Women in the Making of Practical Knowledge: Midwifery Manuals in Europe, 1600–1800"
+    - speaker: Gabriele Cappelli, Suvi Heikkuri and Andrea Incerpi
+      title: "Social Capital and the Rise of Technical Education in Liberal Italy, 1871–1911"
+    - speaker: Stefania Licini and Manuela Mosca
+      title: "Women’s Economic Thought in Practice: The Transition from Charity to Philanthropy"
+  flyer: /assets/docs/2026-12-11-arise-second-conference-programme.pdf
+  flyer_label: Conference programme (PDF)
+  thumb: /assets/img/flyers/2026-12-11-arise-second-conference-programme.jpg
+
+- date: 2026-06-25
+  end_date: 2026-06-27
+  type: Conference paper
+  speakers: Giuliana Freschi
+  title: "Women in the making of practical knowledge: Midwifery manuals in Europe, 1600–1800"
+  place: 23rd STOREP Annual Conference, Università degli Studi di Napoli Federico II, Naples
+  when: "Session B1, The Construction of Economic Knowledge: Institutional and Gendered Perspectives, 26 June, 08:30–10:30"
+  flyer: /assets/docs/2026-06-25-storep-23rd-conference-poster.jpg
+  flyer_label: Conference poster
+  thumb: /assets/img/flyers/2026-06-25-storep-23rd-conference-poster.jpg
+
+- date: 2026-01-30
+  type: Conference paper
+  speakers: Giuliana Freschi
+  title: "Women in the making of practical knowledge: An Exploration"
+  place: Diversity in the Economic Thought, Sapienza Università di Roma, Rome
+  flyer: /assets/docs/2026-01-30-diversity-in-economic-thought-rome.pdf
+  thumb: /assets/img/flyers/2026-01-30-diversity-in-economic-thought-rome.jpg

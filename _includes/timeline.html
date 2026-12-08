@@ -35,7 +35,7 @@
       {%- endif %}
       {%- if e.flyer or e.link %}
       <p class="tl-links">
-        {%- if e.flyer %}<a href="{{ e.flyer | relative_url }}" target="_blank" rel="noopener">Flyer and programme (PDF)</a>{% endif %}
+        {%- if e.flyer %}<a href="{{ e.flyer | relative_url }}" target="_blank" rel="noopener">{{ e.flyer_label | default: "Flyer and programme (PDF)" }}</a>{% endif %}
         {%- if e.flyer and e.link %} · {% endif %}
         {%- if e.link %}<a href="{{ e.link }}" target="_blank" rel="noopener">Details</a>{% endif %}
       </p>
