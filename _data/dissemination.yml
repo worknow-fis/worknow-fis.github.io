@@ -90,10 +90,18 @@
 
 - date: 2026-06-04
   end_date: 2026-06-05
-  type: Conference paper
-  speakers: Raffaele Danna, Stefano Locatelli and Andrea Papi
-  title: "Of Numbers and Practices: The Emergence of a Culture of Commerce and Accounting in Late Medieval Italy"
-  place: Accounting History Review International Conference, Meiji Gakuin University, Tokyo
+  type: Conference
+  title: "Accounting History Review International Conference: Accounting History Unbound"
+  place: Meiji Gakuin University, Tokyo
+  programme_label: Presentations by the WorKnow team
+  programme:
+    - speaker: Raffaele Danna, Stefano Locatelli and Andrea Papi
+      title: "Of Numbers and Practices: The Emergence of a Culture of Commerce and Accounting in Late Medieval Italy"
+    - speaker: Raffaele Danna
+      title: "Reading Numeracy through Accounting Sources: The Use of Numerals in European Accounts (14th–17th Centuries)"
+  flyer: /assets/docs/2026-06-04-accounting-history-review-tokyo.pdf
+  flyer_label: Conference programme (PDF)
+  thumb: /assets/img/flyers/2026-06-04-accounting-history-review-tokyo.jpg
 
 - date: 2026-04-10
   end_date: 2026-04-12
@@ -174,13 +182,9 @@
   title: "The Values of Numbers: The Roots of European Proto-symbolic Algebra in the Technological Transition of Late Medieval Commercial Capitalism"
   place: 2026 Joint Meeting of the European Society for the History of Science and the History of Science Society, University of Edinburgh
   when: talk on 16 July
-
-- date: 2026-06-04
-  end_date: 2026-06-05
-  type: Conference paper
-  speakers: Raffaele Danna
-  title: "Reading numeracy through accounting sources: The use of numerals in European accounts (14th–17th centuries)"
-  place: Accounting History Review International Conference, Meiji Gakuin University, Tokyo
+  flyer: /assets/docs/2026-07-12-eshs-hss-joint-meeting-edinburgh.pdf
+  flyer_label: Conference programme (PDF)
+  thumb: /assets/img/flyers/2026-07-12-eshs-hss-joint-meeting-edinburgh.jpg
 
 - date: 2026-05-27
   end_date: 2026-05-29
@@ -189,6 +193,9 @@
   title: "Knowledge in Use: Writings by Practitioners as Liminal Objects and Sources of Knowledge in Late Medieval and Early Modern Europe"
   place: Convegno Nazionale della Società Italiana di Storia della Scienza, University of L’Aquila
   when: talk on 28 May
+  flyer: /assets/docs/2026-05-27-convegno-siss-laquila.pdf
+  flyer_label: Conference programme (PDF)
+  thumb: /assets/img/flyers/2026-05-27-convegno-siss-laquila.jpg
 
 - date: 2025-12-11
   type: Seminar
@@ -204,11 +211,19 @@
 
 - date: 2025-09-03
   end_date: 2025-09-05
-  type: Conference paper
-  speakers: Raffaele Danna
-  title: "Knowledge in Use: Manuals as Objects and Sources of Knowledge in Late Medieval and Early Modern Europe"
-  place: Convegno Giovani della Società Italiana di Storia della Scienza, University of Padua
-  when: talk on 5 September
+  type: Conference panel
+  title: Knowledge in Use
+  place: "Paesaggi di scienza. Luoghi, oggetti, saperi, immaginari: Convegno Giovani della Società Italiana di Storia della Scienza, University of Padua"
+  when: panel on 5 September
+  programme_label: Presentations by the WorKnow team
+  programme:
+    - speaker: Raffaele Danna
+      title: "Knowledge in Use: Manuals as Objects and Sources of Knowledge in Late Medieval and Early Modern Europe"
+    - speaker: Francesca Masiero
+      title: "Teaching the Abacus in Fifteenth-Century Verona"
+  flyer: /assets/docs/2025-09-03-convegno-giovani-siss-padua.pdf
+  flyer_label: Conference programme (PDF)
+  thumb: /assets/img/flyers/2025-09-03-convegno-giovani-siss-padua.jpg
 
 - date: 2025-07-28
   end_date: 2025-07-30
@@ -217,3 +232,6 @@
   title: "Refiguring accounting practices: The use of numerals in European accounts (14th–17th centuries)"
   place: World Economic History Congress, Lund University
   when: talk on 28 July
+  flyer: /assets/docs/2025-07-28-world-economic-history-congress-lund.pdf
+  flyer_label: Conference programme (PDF)
+  thumb: /assets/img/flyers/2025-07-28-world-economic-history-congress-lund.jpg
