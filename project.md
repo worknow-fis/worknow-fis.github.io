@@ -22,7 +22,7 @@ Practical texts provide direct evidence of how, starting from the late medieval 
 
 ## Economic history
 
-Economic historians, together with exploring environmental, technological, institutional, and macroeconomic factors, have recently revisited the thesis that a key contribution to the “industrial revolution” came from the world of the mechanical arts (Cipolla 1969; Berg 1994, Berg 2007). This literature has stressed the essential role in this period of deep economic change of the knowledge promoted by practically minded enlightenment intellectuals and by humbler figures, such as artisans and other practitioners (Mokyr 2002; 2005; 2017; Berg 2007; Kelly, Mokyr, and Ó Gráda 2014; Cinnirella, Hornung, and Koschnick 2022). Kelly and Ó Gráda (2022) have shown how practical mathematics is a particularly significant field to explore the connections between economic and scientific change in this crucial period.
+Economic historians, together with exploring environmental, technological, institutional, and macroeconomic factors, have recently revisited the thesis that a key contribution to the “industrial revolution” came from the world of the mechanical arts (Cipolla 1969; Berg 1994, Berg 2007). This literature has stressed the essential role in this period of deep economic change of the knowledge promoted by practically minded enlightenment intellectuals and by humbler figures, such as artisans and other practitioners (Mokyr 2002; 2005; 2017; Berg 2007; Kelly, Mokyr, and Ó Gráda 2014; Cinnirella, Hornung, and Koschnick 2025). Kelly and Ó Gráda (2022) have shown how practical mathematics is a particularly significant field to explore the connections between economic and scientific change in this crucial period.
 
 ## The gap
 
