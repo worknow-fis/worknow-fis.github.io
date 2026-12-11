@@ -259,7 +259,7 @@ main { padding-block: var(--s7) var(--s8); }
 .person .who { display: grid; gap: var(--s1); min-width: 0; }
 .person h3 { font-family: var(--f-display); font-weight: 400; font-size: var(--t-xl); line-height: 1.15; }
 .person .role { font-family: var(--f-ui); font-size: var(--t-xs); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
-.photo-credit { margin-top: var(--s6); text-align: right; font-family: var(--f-ui); font-size: var(--t-xs); letter-spacing: .02em; color: var(--muted); }
+.photo-credit { margin-top: var(--s6); text-align: right; font-family: var(--f-body); font-style: italic; font-size: .75rem; letter-spacing: .015em; color: var(--muted); }
 .person .spec { font-size: var(--t-sm); color: var(--muted); }
 .contact { list-style: none; margin: var(--s2) 0 0; padding: 0; display: grid; gap: var(--s2); font-family: var(--f-ui); font-size: var(--t-sm); }
 .contact li { display: flex; align-items: center; gap: var(--s2); min-width: 0; }
